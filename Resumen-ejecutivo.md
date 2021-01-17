@@ -11,6 +11,9 @@ Elena y Laura: Lectura de json, parseo de fecha y hora de votaciones, implementa
 Para esta entrega pretendemos tener todo el código en la rama "master" de nuestro proyecto en GitHub y toda la documentación del mismo en el apartado Wiki del repositorio de Cabina. En cuando al proceso de entrega pretendemos tenerlo todo actualizado y realizar el envío tal y como se pide en la entrega del M3.
 
 
+***
+
+
 ## Política de nombrado e identificación de los entregables:
 
 Los nombres de los recursos necesarios siguen un modelo estándar en cuanto sistema de nombrado, pues todos los nombres son tal cual hacen referencia en el formato de la entrega. En nuestro repositorio podrán encontrar la aplicación y la documentación del M3.
@@ -33,3 +36,5 @@ En caso de enviar un fichero con la anterior información, este se llamará: **M
 
 En cuando a los subapartados del documento del proyecto, todos se llaman igual que en el documento plantilla del proyecto y sus títulos están presentados con tamaños distintos de fuente (más grandes) para diferenciar bien la estructura del documento.
 
+
+***
