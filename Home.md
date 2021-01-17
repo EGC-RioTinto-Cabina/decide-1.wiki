@@ -1,8 +1,8 @@
 # Bienvenid@ a la wiki de Cabina!
 
-Grupo | ID Opera | Curso escolar | Asignatura | Milestone
-------| ---------|---------------|------------|--------------
-1 | -------- | 2020/21 | Evolución y gestión de la configuración | M3/M4
+Grupo | Curso escolar | Asignatura | Milestone
+------|---------------|------------|--------------
+1 | 2020/21 | Evolución y gestión de la configuración | M3/M4
 
 
 ## Los integrantes del grupo somos:
