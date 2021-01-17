@@ -12,7 +12,7 @@ Cáceres Romero, David | 10 | 2
 España González, Elena | 9 | 3
 González Martín, Alejandro | 8 | 2
 Portillo Soler, Laura nivel | 9 | 3
-Rojas Romero, José Joaquín nivel | 39 | 13 | 160 | 0 | Página "About" con información a cerca del proyecto y documentación.
+Rojas Romero, José Joaquín nivel | 39 | 13 | 160 | 0 |2 | Página "About" con información a cerca del proyecto y documentación.
 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
