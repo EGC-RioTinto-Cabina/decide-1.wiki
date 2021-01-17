@@ -94,6 +94,8 @@ La instalación de nuestro sistema puede ser totalmente personalizable como se p
 * Pasaremos a instalar las dependencias utilizando el comando `pip install wheel` seguido de `pip install -r requirements.txt`.
 * Una vez instaladas nuestras dependencias debemos de acceder a nuestra base de datos con el comando `sudo su - postgres`.
 * Debemos de crear el usuario asignado a la base de datos, por lo que debemos introducir `psql -c "create user decide with password 'decide'"`, y la base de datos con `psql -c "create database decide owner decide"`.
+* Una vez hecho esto debemos de salir de postgres con `exit` y acceder a decide dentro del directorio actual con `cd decide`
+* Al estar dentro realizaremos una copia de local_settings.example.py con `cp local_settings.example.py local_settings.py` y modificaremos aquellas direcciones ips con la nuestra, es decir, localhost:8000 para el desarrollo en local.
 ***
 
 ### Gestión de incidencias 
