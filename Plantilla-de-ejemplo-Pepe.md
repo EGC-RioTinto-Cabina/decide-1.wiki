@@ -17,7 +17,7 @@ Así mismo cuando un miembro ha cambiado de _issue_ porque no era capaz de segui
 
 Por otro lado, a la hora de indicar los diferentes _Fixes_ de esas incidencias era mediante _commits_ cuyo mensaje indicase la solución aportada.
 
-* Ejemplo de commit que arregla incidencia de que faltaba el css de la página: 
+* Ejemplo de _commit_ que arregla incidencia de que faltaba el css de la página: 
 
 https://github.com/EGC-RioTinto-Cabina/decide-1/commit/06a23d134ba9df5a4d3702b78689124c76026a9d
 
@@ -33,6 +33,8 @@ Hemos hecho uso del sistema de etiquetado que nos ofrece ZenHub para marcar aque
 
 
 En cuanto al método de comunicación con otros grupos, hemos empleado Whatsapp para comunicar lo antes posible los problemas inoportunos surgidos.
+
+![ImagenDeEjemplo](https://user-images.githubusercontent.com/163561/45906786-497fc380-bdaa-11e8-956d-abcea2f10442.png)
 
 
 
