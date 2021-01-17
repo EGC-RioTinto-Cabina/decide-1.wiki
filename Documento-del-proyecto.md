@@ -164,7 +164,21 @@ Terminal Linux: Los desarrolladores que trabajan en Linux como SO emplean la ter
 
 ## **Indicadores de calidad:**
 
-Integración continua con Travis CI
+### Fixes:
+
+Tenemos un área individual para tratar los fallos originados en el código. De esta manera cada vez que algún desarrollador encuentra algdún fallo o comportamiento inadecuado que no consigue solucionar, automáticamente se crea una nueva _issue_ en el bloque del tablero ZenHub llamado "_Fixes_" para que el resto del grupo podamos ayudar y estar actualizados en todo momento.
+
+
+### Travis-CI: 
+
+Travis-CI nos permitirá realizar todas aquellas pruebas de nuestro sistema facilitando la integración continua y ahorrándonos tiempo. Este proceso se ejecutará cada vez que se realice un Push a cualquiera de las ramas, pudiendo ver el estado de las pruebas una vez finalizadas.
+
+### Todo a la última versión:
+
+Actualmente disponemos de todo el software implementado en el proyecto actualizado a la última versión, tal y como se muestra en el desarrollo práctico de la asignatura con lo que disponemos de una amplia compatibilidad a la hora de introducir las funcionalidades más novedosas que se puedan implementar. 
+
+
+
 
 
 
