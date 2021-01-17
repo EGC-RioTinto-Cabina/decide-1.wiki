@@ -47,8 +47,6 @@ El proceso a seguir para el correcto desarrollo del proyecto se divide en difere
 * Codacy: Con Coday podemos recoger información util al implementarlo con el servicio de Travis-CI. Está información contiene, entre otras, la cobertura de pruebas. Esto nos facilita el desarrollo de un producto completo y que funcione de la manera esperada.
 * Heroku: Heroku nos permite desplegar nuestra aplicación en la nube a través de Travis-CI, solo si todos los tests realizados son validados por Travis.
 
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. 
-
 ### Entorno de desarrollo (800 palabras aproximadamente)
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
 
