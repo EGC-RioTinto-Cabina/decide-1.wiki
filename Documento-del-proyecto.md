@@ -1,4 +1,4 @@
-## Resumen ejecutivo (800 palabras aproximadamente)
+## Resumen ejecutivo
 
 ### Indicadores del proyecto
 
