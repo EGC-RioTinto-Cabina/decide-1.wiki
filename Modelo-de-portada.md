@@ -16,6 +16,6 @@
 ## Enlaces de interés:
 * [repositorio de código](https://github.com/loquesea) 
 * [sistema desplegado](https://loquesea.com.es) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
+* [GTK+ 3 manual](https://developer.gnome.org/gtk3/stable/gtk-getting-started.html) 
 * [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
 * [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
