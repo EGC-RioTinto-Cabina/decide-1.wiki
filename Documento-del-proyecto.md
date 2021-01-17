@@ -15,11 +15,11 @@ Elena y Laura: Lectura de json, parseo de fecha y hora de votaciones, implementa
 
 Miembro del equipo | Horas| Commits | LoC | Test | Issues | Nivel de Implicación | Incremento |
 -------------------|------|---------|-----|------|--------|----------------------|--------------
-Alférez Richarte, Álvaro Jesús| 40| 5 | 340 | 0 | 4 | 8 | Desarrollo del entorno de escritorio elcual incluye log in, comprobaciones de acceso y la muestra de las preguntas
-Cáceres Romero, David | 10 | 2
-España González, Elena | 9 | 3
-González Martín, Alejandro | 8 | 2
-Portillo Soler, Laura nivel | 9 | 3
+Alférez Richarte, Álvaro Jesús| 40 | 5 | 340 | 0 | 4 | 8 | Desarrollo del entorno de escritorio elcual incluye log in, comprobaciones de acceso y la muestra de las preguntas
+Cáceres Romero, David | | | | 10 
+España González, Elena | | | | 9
+González Martín, Alejandro | | | | 8
+Portillo Soler, Laura nivel | | | | 9
 Rojas Romero, José Joaquín nivel | 39 | 13 | 160 | 0 |2 | 8 | Página "About" con información a cerca del proyecto y documentación.
 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
