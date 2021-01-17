@@ -29,6 +29,9 @@ Equipos con los que se ha integrado:
 * [RioTinto-Votaciones](https://github.com/RioTinto-Votaciones/decide)
 
 Por problemas con el equipo de RioTinto-Votaciones no hemos podido realizar la integración continua dada la falta de comunicación y el impedimento de la no realización de su trabajo a tiempo.
+
+***
+
 ### Descripción del sistema (1.500 palabras aproximadamente)
 El proyecto Decide-RioTinto-Cabina consiste en un sistema de votaciones electrónico. Este sistema nos facilita la recogida de información y la disponibilidad de realizar votaciones en cualquier dispositivo, ya sea accediendo desde un navegador web o desde la aplicación Decide Desktop en el escritorio. El sistema facilita dos tipos principales de votaciones:
 * Votación multirespuesta: Estas votaciones pueden contener entre una a varias preguntas en una misma instancia. Se pretende facilitar la recogida de información y su posterior procesado con este tipo de votaciones a la vez que se crean votaciones mas completas y dinámicas.
@@ -43,6 +46,10 @@ Para facilitar el acceso a estas votaciones se ha desarrollado un cliente de esc
 
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
+
+***
+
+
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 El proceso a seguir para el correcto desarrollo del proyecto se divide en diferentes aspectos que serán enunciados a continuación.
 * Reuniones: Las reuniones son un aspecto principal a la hora de realizar un proyecto el cuál requiere de la interacción de varios equipos y personas. Podemos distinguir entre reuniones formales e informales. Como reuniones formales entendemos aquellas previstas con antelación que tienen una fecha de inicio y una fecha de fin concertadas. Estas reuniones son principalmente realizadas para la puesta en común de diferentes puntos del proyecto, como se van ha realizar y el seguimiento de este. Estas reuniones se han llevado a cabo en dos partes. La primera es la reunión de los jefes de equipo y personas de interés para dicha reunión y la posterior comunicación con el resto del equipo por parte de dicho jefe de equipo. También se realizan internamente entre los equipos para el seguimiento, reparto de tarea y correcciones a realizar. El segundo tipo, las reuniones informales, son aquellas que pueden surgir en cualquier momento y son realizadas por diferentes medios de comunicación, principalmente utilizando la herramienta WhatsApp. Las reuniones formales hacen uso de Discord, así como alguna de las reuniones informales.
@@ -53,6 +60,8 @@ El proceso a seguir para el correcto desarrollo del proyecto se divide en difere
 * Travis-CI: Travis-CI nos permitirá realizar todas aquellas pruebas de nuestro sistema facilitando la integración continua y ahorrándonos tiempo. Este proceso se ejecutará cada vez que se realice un Push a cualquiera de las ramas, pudiendo ver el estado de las pruebas una vez finalizadas.
 * Codacy: Con Coday podemos recoger información util al implementarlo con el servicio de Travis-CI. Está información contiene, entre otras, la cobertura de pruebas. Esto nos facilita el desarrollo de un producto completo y que funcione de la manera esperada.
 * Heroku: Heroku nos permite desplegar nuestra aplicación en la nube a través de Travis-CI, solo si todos los tests realizados son validados por Travis.
+
+***
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
@@ -70,6 +79,8 @@ Céntrese en los aspectos particulares de su proyecto en concreto:
 * Elementos de las incidencias: prioridad, estado, tipo, roles
 
 En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla. 
+
+***
 
 ### Gestión del código fuente (1.500 palabras aproximadamente)
 se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
