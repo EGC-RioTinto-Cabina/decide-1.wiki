@@ -33,7 +33,7 @@ En cuanto las funcionalidades introducidas en el sistema actual se encuentran la
 * Se añade la posibilidad de realizar una traducción de los campos de la web a diferentes idiomas.
 * La posibilidad de realizar una petición para participar en una votación, la cuál se mostrará al usuario administrador en un listado para su aprobación y posterior tratamiento.
 * Acceder a un panel con todas las votaciones disponibles para el usuario conectado actualmente, el cuál permitirá redirigir al usuario conectado a la votación seleccionada y continuar con el proceso a realizar.
-
+* Se facilita una página de about en la cuál mostrar toda la información relevante del proyecto así como de sus miembros
 
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
