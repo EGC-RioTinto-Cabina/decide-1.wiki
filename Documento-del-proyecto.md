@@ -87,6 +87,8 @@ se explicarán los procesos, técnicas y herramientas para la gestión del códi
 * Guía de cómo y cuándo hacer _commits_: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías. 
 * _Usage model_ del repositorio: ¿cómo se gestiona el repositorio tanto del proyecto general como de su subproyecto?
 
+***
+
 ### Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
 ![GitHub Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/GitHub_logo_2013.svg/150px-GitHub_logo_2013.svg.png)
 
@@ -118,6 +120,9 @@ De este modo cada desarrollador tendría a su vez una rama propia con el nombre 
 ## **Herramientas empleadas**
 
 En primer lugar comentar que Git está basado en linux por lo que sería un poco obvio tratar este tema así que diremos simplemente que todos disponemos de un entorno linux instalado en nuestros terminales ya sea de manera virtualizada o como sistema operativo principal. A continuación listamos las herramientas usadas:
+
+***
+
 
 
 ### **Para gestionar la integración contínua:**
@@ -159,6 +164,8 @@ Integración continua con Travis CI
 
 
 
+
+***
 
 ### Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)
 Se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
