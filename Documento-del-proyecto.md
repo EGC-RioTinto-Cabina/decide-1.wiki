@@ -7,9 +7,13 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
+[Alférez Richarte, Álvaro Jesús](https://github.com/alvalfric) | 40 | 5 | 340 | 0 | 4 | Desarrollo del entorno de escritorio el cual incluye un log in, comprobaciones de acceso y la muestra de las preguntas
+[Cáceres Romero, David](https://github.com/D-RHYM) | HH | XX | YY | ZZ | II | Descripción breve 
+[España González, Elena](https://github.com/eleespana) | HH | XX | YY | ZZ | II | Descripción breve 
+[González Martín, Alejandro](https://github.com/Alejandrogm1) | HH | XX | YY | ZZ | II | Descripción breve 
+[Portillo Soler, Laura](https://github.com/lauporsol) | HH | XX | YY | ZZ | II | Descripción breve 
+[Rojas Romero, José Joaquín](https://github.com/josrojrom1-20) | HH | XX | YY | ZZ | II | Descripción breve 
+
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
