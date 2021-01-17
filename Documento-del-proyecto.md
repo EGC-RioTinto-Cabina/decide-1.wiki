@@ -114,6 +114,10 @@ La instalación de nuestro sistema puede ser totalmente personalizable como se p
 * Debemos de crear el usuario asignado a la base de datos, por lo que debemos introducir `psql -c "create user decide with password 'decide'"`, y la base de datos con `psql -c "create database decide owner decide"`.
 * Una vez hecho esto debemos de salir de postgres con `exit` y acceder a decide dentro del directorio actual con `cd decide`
 * Al estar dentro realizaremos una copia de local_settings.example.py con `cp local_settings.example.py local_settings.py` y modificaremos aquellas direcciones ips con la nuestra, es decir, localhost:8000 para el desarrollo en local.
+* Una vez hecho estos cambios pasaremos a migrar la base de datos con `./manage.py migrate`
+* Necesitaremos un super usuario para acceder al sistema, por lo que para crearlo utilizaremos `./manage.py createsuperuser` y rellenaremos por consola todos los datos que se nos piden.
+* Para finalizar, solo nos queda la ejecución de nuestra aplicación. Esta se ejecuta con el comando `./manage.py runserver`, la cual podrá accederse desde http://localhost:8000
+
 ***
 
 ### Gestión de incidencias 
