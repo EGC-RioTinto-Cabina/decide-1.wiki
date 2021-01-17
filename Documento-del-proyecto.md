@@ -7,6 +7,8 @@ Elena y Laura: Lectura de json, parseo de fecha y hora de votaciones, implementa
 
 Álvaro y José Joaquín: Creación de cliente de escritorio en PyCharm, colaboración con el desarrollo de la multirespuesta, creación de una ventana "About" del grupo y Documentación.
 
+***
+
 ### Indicadores del proyecto
 
 (_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
@@ -21,6 +23,8 @@ Portillo Soler, Laura nivel | 9 | 3
 Rojas Romero, José Joaquín nivel | 39 | 13 | 160 | 0 |2 | Página "About" con información a cerca del proyecto y documentación.
 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
+
+***
 
 ### Integración con otros equipos
 Equipos con los que se ha integrado: 
@@ -65,6 +69,8 @@ El proceso a seguir para el correcto desarrollo del proyecto se divide en difere
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
+
+***
 
 ### Gestión de incidencias (1.500 palabras aproximadamente)
 se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
@@ -135,6 +141,8 @@ Git Stagging: Plugin de Eclipse empleado para hacer sentencias “push”, “pu
 
 Terminal Linux: Los desarrolladores que trabajan en Linux como SO emplean la terminal por defecto o con algunos plugins para cambiar la apariencia de la misma.
 
+***
+
 ### **IDES de desarrollo:**
 
 [Eclipse IDE](https://www.eclipse.org/): Entorno de desarrollo integrado usado por la mayoría de desarrolladores estudiantes y por tanto uno de los más conocidos por nosotros.
@@ -144,6 +152,8 @@ Terminal Linux: Los desarrolladores que trabajan en Linux como SO emplean la ter
 [PyCharm](https://www.jetbrains.com/pycharm/): lenguaje basado en Python con el que se ha desarrollado un cliente de escritorio usando el IDE GTK +3.
 
 [GTK +3](https://www.gtk.org/): Entorno de desarrollo integrado empleado para construir el cliente de escritorio en Windows.
+
+***
 
 ### **Soporte:**
 
@@ -233,6 +243,8 @@ Lanzamos la aplicacion en el puerto 5000:80
 **docker run -p 5000:80 decidee**
 
 
+***
+
 ## Proceso definido para las entregas:
 
 Para esta entrega pretendemos tener todo el código en la rama "master" de nuestro proyecto en GitHub y toda la documentación del mismo en el apartado Wiki del repositorio de Cabina. En cuando al proceso de entrega pretendemos tenerlo todo actualizado y realizar el envío tal y como se pide en la entrega del M3.
@@ -273,5 +285,7 @@ En cuando a los subapartados del documento del proyecto, todos se llaman igual q
 ### Ejercicio de propuesta de cambio
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
 
+***
+
 ### Conclusiones y trabajo futuro
-se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+Sabemos que la situación sobrevenida ha dificultado en muchos aspectos el desarrollo de la asignatura y nos hemos visto obligados a tomar medidas óptimas. El proyecto nos ha supuesto un verdadero reto al agruparnos aleatoriamente y tener que hacer un proyecto con tantas personas involucradas que al final hemos sabido sobrellevar aunque con esfuerzo por parte de todos los miembros del equipo. Creemos que hemos obtenido quizás un proyecto con un nivel funcional indirectamente proporcional al número de horas empleadas aunque satisfechos con el producto final. Todos estamos de acuerdo en que tal vez un poco de documentación extra a cerca del uso y funcionamiento básico de Django y unas bases simplificadas del uso del lenguaje Python para emplearlas en el desarrollo hubiesen ahorrado muchas labores de documentación externa en la web cuyo esfuerzo podría haberse enfocado en desarrollo de más funcionalidades en la aplicación.
