@@ -15,23 +15,14 @@
 
 # Resumen de total de reuniones empleadas en el equipo
 * Total de reuniones: TR
-* Total de reuniones presenciales: TRP
+* Total de reuniones presenciales: 0
 * Total de reuniones virtuales: TRV
-* Total de tiempo empleado en reuniones presenciales: TTRP
+* Total de tiempo empleado en reuniones presenciales: 0
 * Total de tiempo empleado en reuniones virtuales: TTRP
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
-## ACTA 2019-01
-(_usar el formato año-identificador para poner número al acta. En dicho identificador se recomienda usar un número incremental. La primera reunión deberá tener los acuerdos tomados para el "acta fundacional" según lo que se refleja en el enunciado del proyecto_)
-* Asistentes: A, B, C
+## ACTA 2020-01
+* Asistentes: Todos
 * Acuerdos tomados:
-  * Acuerdo 2019-01-01: redacción del acuerdo
-  * ..
-  * Acuerdo 2019-01-NN: redacción del acuerdo
-
-## ACTA 2019-02
-* Asistentes: A, B, C
-* Acuerdos tomados:
-  * Acuerdo 2019-02-01: redacción del acuerdo
-  * ..
-  * Acuerdo 2019-02-NN: redacción del acuerdo
+  * Acuerdo 2020-01-01: se acuerda realizar el trabajo por parejas, las cuales están formadas por Laura Portillo Soler y Elena España González, José Joaquín Rojas Romero y  Álvaro Jesús Alférez Richarte, David Cáceres Romero y Alejandro González Martín
+  * Acuerdo 2020-01-02: se decide implementar si/no, multirespuesta y modificación del CSS
