@@ -20,7 +20,7 @@ España González, Elena |60 |11 |220 |5  |8  | Organización | Parseo de json d
 González Martín, Alejandro |60 |13 |280 |6 |14  | Asistencia |
 Portillo Soler, Laura nivel |60 |24 |230 |5 |8  | Organización |Parseo de json de preguntas, implementación de votación de tipo si/no y multirespuestas en la página de cabina. Página de confirmación de la votación y planteada la traducción de la página.
 Rojas Romero, José Joaquín nivel | 39 | 13 | 160 | 0 |2 | Asistencia | Página "About" con información a cerca del proyecto y documentación.
-**TOTAL** | 324  | 83 | tYY | tZZ | tII 
+**TOTAL** | 324  | 83 | 1.590| 22 | 50
 
 ***
 
