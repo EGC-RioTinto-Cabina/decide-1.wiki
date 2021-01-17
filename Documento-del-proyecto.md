@@ -11,7 +11,6 @@ Elena y Laura: Lectura de json, parseo de fecha y hora de votaciones, implementa
 
 ### Indicadores del proyecto
 
-(_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
 
 Miembro del equipo | Horas| Commits | LoC | Test | Issues | Nivel de Implicación | Incremento |
 -------------------|------|---------|-----|------|--------|----------------------|--------------
@@ -191,7 +190,7 @@ Los commits dentro de nuestro repositorio se realizarán cada vez que se conside
 
 `<type>: <subject> [; <issue>]`
 
-* Type: grupo de cambios al que pertenece el commit, entre los que se encuentra Fix, Feature, Doc y Test.
+* Type: grupo de cambios al que pertenece el commit, entre los que se encuentra [Fix](https://github.com/EGC-RioTinto-Cabina/decide-1/pull/20), (Feature)[https://github.com/EGC-RioTinto-Cabina/decide-1/commit/6d4dda26fc8c5a281e3d091ae1122fbde638819d], Doc y [Test](https://github.com/EGC-RioTinto-Cabina/decide-1/pull/17).
 * Subject: descripción breve del commit.
 * Issue: campo opcional en el que se indica el identificador de la incidencia.
 * Body: descripción detallada de los cambios que realizará el commit.
