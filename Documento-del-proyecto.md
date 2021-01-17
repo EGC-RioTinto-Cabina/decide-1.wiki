@@ -17,11 +17,12 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
 ### Integración con otros equipos
-Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
+Equipos con los que se ha integrado: 
+* [RioTinto-PostProcesado](https://github.com/RioTinto-PostProcesado/decide)
+* [EGC-RioTinto-Visualizacion](https://github.com/EGC-RioTinto-Visualizacion/decide) 
+* [RioTinto-Votaciones](https://github.com/RioTinto-Votaciones/decide)
 
+Por problemas con el equipo de RioTinto-Votaciones no hemos podido realizar la integración continua dada la falta de comunicación y el impedimento de la no realización de su trabajo a tiempo.
 ### Descripción del sistema (1.500 palabras aproximadamente)
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
