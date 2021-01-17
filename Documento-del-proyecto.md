@@ -17,7 +17,7 @@ Miembro del equipo | Horas| Commits | LoC | Test | Issues | Nivel de Implicació
 -------------------|------|---------|-----|------|--------|----------------------|--------------
 Alférez Richarte, Álvaro Jesús| 40 | 5 | 340 | 0 | 4 | 8 | Desarrollo del entorno de escritorio elcual incluye log in, comprobaciones de acceso y la muestra de las preguntas
 Cáceres Romero, David | | | | |  |  10 
-España González, Elena | | | |  |  | 9
+España González, Elena |60 |11 | |  |  | 9
 González Martín, Alejandro | | | |  |  | 8
 Portillo Soler, Laura nivel | | | | |  |  9
 Rojas Romero, José Joaquín nivel | 39 | 13 | 160 | 0 |2 | 8 | Página "About" con información a cerca del proyecto y documentación.
