@@ -182,6 +182,21 @@ Para realizar todos los _commits_ se ha usado la plantilla que viene por defecto
 ***
 
 ### Gestión del código fuente (1.500 palabras aproximadamente)
+
+El principal foco de la gestión del código fuente es el respositorio central https://github.com/EGC-RioTinto/decide. En el se centrará todo el código realizado por los miembros de EGC-RioTinto, por lo que es la mayor fuente de conflictos. Para evitar estos conflictos cada grupo dispondrá de una rama en la cuál se subirá el desarrollo individual de los subequipos para su posterior merge a la rama principal. Esta rama principal debe estar lo más actualizada posible para que no se produzcan incongruencias imposibilitando el correcto desarrollo del proyecto.
+
+Nuestro repositorio, https://github.com/EGC-RioTinto-Cabina/decide-1, contendrá todo el código referente al desarrollo de Cabina. En el se creará una rama auxiliar llamada cabina-develop de la cuál dependerán el resto de ramas creadas para cada uno de los incrementos funcionales del sistema. Estos incrementos tienen un correlación con las tareas encomendadas a nuestro subequipo de trabajo, las cuales se traducen en issues.
+
+Los commits dentro de nuestro repositorio se realizarán cada vez que se considere que aumenta un incremento funcional y estemos seguros de que no tendrá conflictos con cualquier otra parte del sistema. Si se diera algún tipo de conflicto o la detección de un error, este será notificado y se realizará el subsecuente commit para arreglarlo. Los commits deben de seguir la siguiente estructura para que sean debidamente identificados:
+`<type>: <subject> [; <issue>]`
+* Type: grupo de cambios al que pertenece el commit, entre los que se encuentra Fix, Feature, Doc y Test.
+* Subject: descripción breve del commit.
+* Issue: campo opcional en el que se indica el identificador de la incidencia.
+* Body: descripción detallada de los cambios que realizará el commit.
+
+
+
+
 se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
 * Guía de cómo y cuándo hacer _commits_: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías. 
 * _Usage model_ del repositorio: ¿cómo se gestiona el repositorio tanto del proyecto general como de su subproyecto?
