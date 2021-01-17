@@ -26,14 +26,6 @@ Por problemas con el equipo de RioTinto-Votaciones no hemos podido realizar la i
 El proyecto Decide-RioTinto-Cabina consiste en un sistema de votaciones electrónico. Este sistema nos facilita la recogida de información y la disponibilidad de realizar votaciones en cualquier dispositivo, ya sea accediendo desde un navegador web o desde la aplicación Decide Desktop en el escritorio. El sistema facilita dos tipos principales de votaciones:
 * Votación multirespuesta: Estas votaciones pueden contener entre una a varias preguntas en una misma instancia. Se pretende facilitar la recogida de información y su posterior procesado con este tipo de votaciones a la vez que se crean votaciones mas completas y dinámicas.
 * Votación Si/No: Votaciones de respuesta dual la cuál nos permite hacer preguntas mas concretas con una respuesta acotada.
-Para facilitar el acceso a estas votaciones se ha desarrollado un cliente de escritorio y se han implementado una serie de funcionalidades en el sistema actual.
-Por un lado, el cliente de escritorio esta pensado para el uso en cabinas de votación con la posibilidad de la implementación en un equipo de uso privado. Este cliente nos permitirá acceder a una votación introduciendo nuestros datos en un formulario de verificación. Se comprobará el acceso a la votación y si ya se ha realizado o no el voto con el usuario introducido. Una vez entremos en la votación, se nos mostrarán las diferentes preguntas y opciones las cuales podremos enviar una vez cumplimentadas.
-En cuanto las funcionalidades introducidas en el sistema actual se encuentran las siguientes:
-* Se ha actualizado el diseño del CSS para hacer la aplicación más atractiva e intuitiva.
-* Se añade la posibilidad de realizar una traducción de los campos de la web a diferentes idiomas.
-* La posibilidad de realizar una petición para participar en una votación, la cuál se mostrará al usuario administrador en un listado para su aprobación y posterior tratamiento.
-* Acceder a un panel con todas las votaciones disponibles para el usuario conectado actualmente, el cuál permitirá redirigir al usuario conectado a la votación seleccionada y continuar con el proceso a realizar.
-* Se facilita una página de about en la cuál mostrar toda la información relevante del proyecto así como de sus miembros
 
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
@@ -155,13 +147,7 @@ _Para ello vamos a la terminal y desinstalamos cualquier versión antigua de Doc
 _Luego instalamos las dependencias que nos sugiere y finalmente el paquete con la llave de Docker:_
 
 
-**sudo apt-get update**
-    **sudo apt-get install \**
-    **apt-transport-https \**
-    **ca-certificates \**
-    **curl \**
-    **gnup-agent \**
-    **software-properties-common**
+**sudo apt-get update \sudo apt-get install \apt-transport-https \ca-certificates \curl \gnup-agent \software-properties-common**
 
 
 **curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -**
@@ -197,6 +183,14 @@ _Probamos docker:_
 
 Una vez comprobado que todo esta instalado nos dirigimos al directorio "/decide-1/docker" y hacemos un build desde el Dockerfile:
 **docker build -t decidee .**
+
+Comprobamos las imagenes:
+
+**docker images**
+
+Lanzamos la aplicacion en el puerto 5000:80
+
+**docker run -p 5000:80 decidee**
 
 
 
