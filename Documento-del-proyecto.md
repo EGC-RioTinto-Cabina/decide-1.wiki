@@ -190,16 +190,10 @@ Los commits dentro de nuestro repositorio se realizarán cada vez que se conside
 
 `<type>: <subject> [; <issue>]`
 
-* Type: grupo de cambios al que pertenece el commit, entre los que se encuentra [Fix](https://github.com/EGC-RioTinto-Cabina/decide-1/pull/20), (Feature)[https://github.com/EGC-RioTinto-Cabina/decide-1/commit/6d4dda26fc8c5a281e3d091ae1122fbde638819d], Doc y [Test](https://github.com/EGC-RioTinto-Cabina/decide-1/pull/17).
+* Type: grupo de cambios al que pertenece el commit, entre los que se encuentra [Fix](https://github.com/EGC-RioTinto-Cabina/decide-1/pull/20), [Feature](https://github.com/EGC-RioTinto-Cabina/decide-1/commit/6d4dda26fc8c5a281e3d091ae1122fbde638819d), Doc y [Test](https://github.com/EGC-RioTinto-Cabina/decide-1/pull/17).
 * Subject: descripción breve del commit.
 * Issue: campo opcional en el que se indica el identificador de la incidencia.
 * Body: descripción detallada de los cambios que realizará el commit.
-
-
-
-se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
-
-* _Usage model_ del repositorio: ¿cómo se gestiona el repositorio tanto del proyecto general como de su subproyecto?
 
 ***
 
