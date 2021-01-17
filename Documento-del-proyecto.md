@@ -24,6 +24,10 @@ Equipos con los que se ha integrado:
 
 Por problemas con el equipo de RioTinto-Votaciones no hemos podido realizar la integración continua dada la falta de comunicación y el impedimento de la no realización de su trabajo a tiempo.
 ### Descripción del sistema (1.500 palabras aproximadamente)
+El proyecto Decide-RioTinto-Cabina consiste en un sistema de votaciones orientado al
+
+
+
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
