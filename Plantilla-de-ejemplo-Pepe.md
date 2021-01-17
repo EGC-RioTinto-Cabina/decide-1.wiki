@@ -1,15 +1,16 @@
- Gestión de incidencias (1.500 palabras aproximadamente)
+## Gestión de incidencias
 
-se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso.
 
-La gestión de incidencias debería contener explícitamente dos apartados. Uno de cómo se han gestionado la incidencias internas y otro el cómo se han gestionado y se ofrece protocolo para gestionar las incidencias externas tanto las recibidas como las que se reporten a otros subsistemas. Las internas son aquellas incidencias relacionadas con el propio equipo, las externas son aquellas que se gestionan con el resto de equipos del proyecto.
+Las incidencias internas se han tratado mediante reuniones con miembros de la pareja o del grupo en general en un canal privado de Discord hasta conseguir solucinarlas y finalmente poder tener funcionando la parte del código en cuestión. Por otro lado, a la hora de indicar los diferentes _Fixes_ de esas incidencias era mediante _commits_ cuyo mensaje indicase la solución aportada.
 
-Cuando una incidencia esté relacionada con un commit, señalar el commit dentro de la propia incidencia y viceversa.
+Ejemplo de commit que arregla incidencia de que faltaba el css de la página: 
 
-Céntrese en los aspectos particulares de su proyecto en concreto:
+https://github.com/EGC-RioTinto-Cabina/decide-1/commit/06a23d134ba9df5a4d3702b78689124c76026a9d
 
-    Guía de cómo y cuándo crear incidencias: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías.
-    Plantilla(s) que ha usado para la gestión de incidencias
-    Elementos de las incidencias: prioridad, estado, tipo, roles
+Arreglo de b-fom-radio: 
 
-En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla.
+https://github.com/EGC-RioTinto-Cabina/decide-1/commit/8046d0dbf695e98524de00abc3bde0dc5a0c4d3b
+
+
+Hemos hecho uso del sistema de etiquetado que nos ofrece ZenHub para marcar aquellar _issues_ que necesitan ser implementadas con "_Implementation_" y aquellas que no tienen aún su totalidad del funcionamiento o que no se comportan de manera esperada se marcan con "Bug"
+
