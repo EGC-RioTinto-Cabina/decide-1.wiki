@@ -88,10 +88,10 @@ La instalación del proyecto requiere de ciertas dependencias para el correcto f
 * Heroku
 
 La instalación de nuestro sistema puede ser totalmente personalizable como se puede ver en los distintos entornos de desarrollo descritos anteriormente. Todos siguen los siguientes pasos que vamos a mostrar a continuación:
-* Primero debemos de crear un entorno de desarrollo utilizando la consola y el comando python3 -m env nombreDelEntorno.
-* A continuación debemos de clonar el proyecto principal de nuestro repositorio intorduciendo git clone https://github.com/EGC-RioTinto-Cabina/decide-1
-* Una vez hecho esto pasaremos a activar el entorno con source/nombreDelEntorno/activate y accedemos al directorio decide dentro de este.
-* Pasaremos a instalar las dependencias utilizando el comando pip install wheel seguido de pip install -r requirements.txt.
+* Primero debemos de crear un entorno de desarrollo utilizando la consola y el comando `python3 -m env nombreDelEntorno`.
+* A continuación debemos de clonar el proyecto principal de nuestro repositorio introduciendo `git clone https://github.com/EGC-RioTinto-Cabina/decide-1`
+* Una vez hecho esto pasaremos a activar el entorno con `source/nombreDelEntorno/activate` y accedemos al directorio decide dentro de este con `cd decide`.
+* Pasaremos a instalar las dependencias utilizando el comando `pip install wheel` seguido de `pip install -r requirements.txt`.
 * Una vez instaladas nuestras dependencias debemos de acceder a nuestra base de datos con el comando sudo su - postgres.
 * Debemos de crear el usuario asignado a la base de datos, por lo que debemos introducir psql -c "create user decide with password 'decide'", y la base de datos con 'psql -c "create database decide owner decide"'.
 ***
