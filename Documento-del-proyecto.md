@@ -57,12 +57,24 @@ se explicará el sistema desarrollado desde un punto de vista funcional y arquit
 ### Visión global del proceso de desarrollo 
 El proceso a seguir para el correcto desarrollo del proyecto se divide en diferentes aspectos que serán enunciados a continuación.
 * Reuniones: Las reuniones son un aspecto principal a la hora de realizar un proyecto el cuál requiere de la interacción de varios equipos y personas. Podemos distinguir entre reuniones formales e informales. Como reuniones formales entendemos aquellas previstas con antelación que tienen una fecha de inicio y una fecha de fin concertadas. Estas reuniones son principalmente realizadas para la puesta en común de diferentes puntos del proyecto, como se van ha realizar y el seguimiento de este. Estas reuniones se han llevado a cabo en dos partes. La primera es la reunión de los jefes de equipo y personas de interés para dicha reunión y la posterior comunicación con el resto del equipo por parte de dicho jefe de equipo. También se realizan internamente entre los equipos para el seguimiento, reparto de tarea y correcciones a realizar. El segundo tipo, las reuniones informales, son aquellas que pueden surgir en cualquier momento y son realizadas por diferentes medios de comunicación, principalmente utilizando la herramienta WhatsApp. Las reuniones formales hacen uso de Discord, así como alguna de las reuniones informales.
+
+
 * Issues: Las Issues son cualquier tarea, incremento o arreglo a implementar en el proyecto. Está issue es asignada a un miembro del equipo el cuál debe encargarse de realizarla. Una issue puede tener diferentes estados, entre los cuales encontramos los tres principales (TODO, In progress y Done). Para administrar el seguimiento de estas issues se ha utilizado la herramienta Zenhub, de la cuál disponen todos los miembros del equipo.
+
+
 * Branchs: Para cada incremento funcional se utiliza una rama independiente, la cuál estará lo más actualizada posible con el resto de funcionalidades implementadas. Estas ramas son creadas en GitHub por la persona encargada de la tarea.
+
+
 * Desarrollo: Se desarrollará la funcionalidad o el arreglo en la rama creada para este. El proceso de este desarrollo debe de tener una correlación con las issues listadas en Zenhub para poder seguirlo. Una vez el desarrollo es completado se realizará un Push a la rama encomendada y una posterior Pull Request a la rama principal donde se congregan todas las funcionalidades del sistema. Esta Pull Request será aceptada por el miembro del equipo que desarrolla la funcionalidad y podrá ser denegada por el jefe del equipo.
+
+
 * Fixes: En el caso de que exista algún conflicto se crearan una series de Fixes. Estos Fixes nos permitirán saber que falla, el estado de su arreglo y la persona encargada del mismo. Los Fixes se incluyen dentro de las Issues por lo que se podrán ver en el tablero de Zenhub.
 * Travis-CI: Travis-CI nos permitirá realizar todas aquellas pruebas de nuestro sistema facilitando la integración continua y ahorrándonos tiempo. Este proceso se ejecutará cada vez que se realice un Push a cualquiera de las ramas, pudiendo ver el estado de las pruebas una vez finalizadas.
+
+
 * Codacy: Con Coday podemos recoger información util al implementarlo con el servicio de Travis-CI. Está información contiene, entre otras, la cobertura de pruebas. Esto nos facilita el desarrollo de un producto completo y que funcione de la manera esperada.
+
+
 * Heroku: Heroku nos permite desplegar nuestra aplicación en la nube a través de Travis-CI, solo si todos los tests realizados son validados por Travis.
 
 ***
@@ -73,7 +85,11 @@ El equipo de desarrollo ha utilizado diferentes entornos de desarrollo. Estos en
 * Instalación en el equipo de Ubuntu 20.04 LTS Desktop con Python 3.8.5  y Visual Studio Code.
 * Instalación de Ubuntu 20.04 LTS Desktop con Python 3.8.5 y Eclipse DE.
 * Instalación de Ubuntu 20.04 LTS Desktop con Python 3.8.5 y PyCharm EDU 2020.3.
+
+
 La instalación del proyecto requiere de ciertas dependencias para el correcto funcionamiento del mismo. Estas dependencias se instalan siguiendo la guía propuesta en la asignatura y son las siguientes:
+
+
 * Django 2.0
 * Pycryptoddome 3.6.6
 * Django REST Framework 3.7.7
@@ -88,6 +104,8 @@ La instalación del proyecto requiere de ciertas dependencias para el correcto f
 * Heroku
 
 La instalación de nuestro sistema puede ser totalmente personalizable como se puede ver en los distintos entornos de desarrollo descritos anteriormente. Todos siguen los siguientes pasos que vamos a mostrar a continuación:
+
+
 * Primero debemos de crear un entorno de desarrollo utilizando la consola y el comando `python3 -m env nombreDelEntorno`.
 * A continuación debemos de clonar el proyecto principal de nuestro repositorio introduciendo `git clone https://github.com/EGC-RioTinto-Cabina/decide-1`
 * Una vez hecho esto pasaremos a activar el entorno con `source/nombreDelEntorno/activate` y accedemos al directorio decide dentro de este con `cd decide`.
@@ -96,9 +114,6 @@ La instalación de nuestro sistema puede ser totalmente personalizable como se p
 * Debemos de crear el usuario asignado a la base de datos, por lo que debemos introducir `psql -c "create user decide with password 'decide'"`, y la base de datos con `psql -c "create database decide owner decide"`.
 * Una vez hecho esto debemos de salir de postgres con `exit` y acceder a decide dentro del directorio actual con `cd decide`
 * Al estar dentro realizaremos una copia de local_settings.example.py con `cp local_settings.example.py local_settings.py` y modificaremos aquellas direcciones ips con la nuestra, es decir, localhost:8000 para el desarrollo en local.
-* Una vez hecho estos cambios pasaremos a migrar la base de datos con `./manage.py migrate`
-* Necesitaremos un super usuario para acceder al sistema, por lo que para crearlo utilizaremos `./manage.py createsuperuser` y rellenaremos por consola todos los datos que se nos piden.
-* Para finalizar, solo nos queda la ejecución de nuestra aplicación. Esta se ejecuta con el comando `./manage.py runserver`, la cual podrá accederse desde (http://localhost:8000)[http://localhost:8000]
 ***
 
 ### Gestión de incidencias 
