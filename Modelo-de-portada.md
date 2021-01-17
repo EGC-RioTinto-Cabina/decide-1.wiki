@@ -14,8 +14,6 @@
 * [Rojas Romero, José Joaquín](https://github.com/josrojrom1-20)
 
 ## Enlaces de interés:
-* [repositorio de código](https://github.com/loquesea) 
-* [sistema desplegado](https://loquesea.com.es) 
+* [Repositorio de código](https://github.com/EGC-RioTinto-Cabina/decide-1) 
+* [Sistema desplegado](https://loquesea.com.es) 
 * [GTK+ 3 manual](https://developer.gnome.org/gtk3/stable/gtk-getting-started.html) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
