@@ -34,6 +34,8 @@ Hemos hecho uso del sistema de etiquetado que nos ofrece ZenHub para marcar aque
 
 En cuanto al método de comunicación con otros grupos, hemos empleado Whatsapp para comunicar lo antes posible los problemas inoportunos surgidos.
 
+La siguiente figura no es de nuestro proyecto pero nos permite visualizar de una manera muy similar como quedaría nuestro DashBoard una vez que entran en juego todas las incidencias anteriormente mencionadas con un etiquetado con nombres muy parecidos y sugerentes y ocupando las mismas columnas:
+
 ![ImagenDeEjemplo](https://user-images.githubusercontent.com/163561/45906786-497fc380-bdaa-11e8-956d-abcea2f10442.png)
 
 
