@@ -5,14 +5,14 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 
 (_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
 
-Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
-------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Alférez Richarte, Álvaro Jesús](https://github.com/alvalfric) | 40 | 5 | 340 | 0 | 4 | Desarrollo del entorno de escritorio el cual incluye un log in, comprobaciones de acceso y la muestra de las preguntas
-[Cáceres Romero, David](https://github.com/D-RHYM) | HH | XX | YY | ZZ | II | Descripción breve 
-[España González, Elena](https://github.com/eleespana) | HH | XX | YY | ZZ | II | Descripción breve 
-[González Martín, Alejandro](https://github.com/Alejandrogm1) | HH | XX | YY | ZZ | II | Descripción breve 
-[Portillo Soler, Laura](https://github.com/lauporsol) | HH | XX | YY | ZZ | II | Descripción breve 
-[Rojas Romero, José Joaquín](https://github.com/josrojrom1-20) | HH | XX | YY | ZZ | II | Descripción breve 
+Miembro del equipo | Horas| Commits | LoC | Test | Issues | Incremento |
+-------------------|------|---------|-----|------|--------|--------------
+Alférez Richarte, Álvaro Jesús| 40| 5 | 340 | 0 | 4 | Desarrollo del entorno de escritorio elcual incluye log in, comprobaciones de acceso y la muestra de las preguntas
+Cáceres Romero, David | 10 | 2
+España González, Elena | 9 | 3
+González Martín, Alejandro | 8 | 2
+Portillo Soler, Laura nivel | 9 | 3
+Rojas Romero, José Joaquín nivel | 39 | 13 | 160 | 0 | Página "About" con información a cerca del proyecto y documentación.
 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
