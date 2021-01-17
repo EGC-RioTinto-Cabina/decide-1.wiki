@@ -23,8 +23,9 @@ Equipos con los que se ha integrado:
 
 Por problemas con el equipo de RioTinto-Votaciones no hemos podido realizar la integración continua dada la falta de comunicación y el impedimento de la no realización de su trabajo a tiempo.
 ### Descripción del sistema (1.500 palabras aproximadamente)
-El proyecto Decide-RioTinto-Cabina consiste en un sistema de votaciones electrónico. Este sistema nos facilita la recogida de información y la disponibilidad de realizar votaciones en cualquier dispositivo, ya sea accediendo desde un navegador web o desde la aplicación Decide Desktop en el escritorio.
-
+El proyecto Decide-RioTinto-Cabina consiste en un sistema de votaciones electrónico. Este sistema nos facilita la recogida de información y la disponibilidad de realizar votaciones en cualquier dispositivo, ya sea accediendo desde un navegador web o desde la aplicación Decide Desktop en el escritorio. El sistema facilita dos tipos principales de votaciones:
+* Votación multirespuesta: Estas votaciones pueden contener entre una a varias preguntas en una misma instancia. Se pretende facilitar la recogida de información y su posterior procesado con este tipo de votaciones a la vez que se crean votaciones mas completas y dinámicas.
+* Votación Si/No: Votaciones de respuesta dual la cuál nos permite hacer preguntas mas concretas con una respuesta acotada.
 
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
