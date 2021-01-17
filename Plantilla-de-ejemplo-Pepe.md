@@ -1,7 +1,12 @@
 ## Gestión de incidencias
 
+En el siguiente enlace puede observar con detalle nuestro DashBoard de ZenHub con todas las incidencias del grupo:
+
+* https://github.com/EGC-RioTinto/decide#workspaces/egc-riotinto-5fe3b53cc011e80011f51d2c/board?repos=319744321
 
 Las incidencias internas se han tratado mediante reuniones con miembros de la pareja o del grupo en general en un canal privado de Discord hasta conseguir solucinarlas y finalmente poder tener funcionando la parte del código en cuestión. Así, cada vez que un desarrollador obtenía la solución a un problema, se probaba en local, luego se comunicaba que iba a ser _mergeada_ a la rama _develop_ y finalmente se creaba el _commit_ con la solución.
+
+![ImagenEjemploIssues](https://blog.zenhub.com/content/images/2020/09/twitter_automatedworkflows_workflow_v1-1.gif)
 
 * Ejemplo de solución la _issue_ "about": https://github.com/EGC-RioTinto/decide/issues/29
 
