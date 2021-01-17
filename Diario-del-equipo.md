@@ -18,7 +18,7 @@
 * Total de reuniones presenciales: 0
 * Total de reuniones virtuales: 5
 * Total de tiempo empleado en reuniones presenciales: 0
-* Total de tiempo empleado en reuniones virtuales: 4
+* Total de tiempo empleado en reuniones virtuales: 5
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2020-01
