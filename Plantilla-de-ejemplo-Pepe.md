@@ -39,5 +39,10 @@ La siguiente figura no es de nuestro proyecto pero nos permite visualizar de una
 ![ImagenDeEjemplo](https://user-images.githubusercontent.com/163561/45906786-497fc380-bdaa-11e8-956d-abcea2f10442.png)
 
 
+Para realizar todos los _commits_ se ha usado la plantilla que viene por defecto, en la cual simplemente mediante un comando por consola del tipo: **git commit -m "Funcion y breve descripción"** añadimos el contenido a la rama correspondiente y el _commit_ que lo especifica
+
+
+
+
 
 
