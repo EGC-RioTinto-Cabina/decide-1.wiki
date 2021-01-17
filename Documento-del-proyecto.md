@@ -36,7 +36,7 @@ Por problemas con el equipo de RioTinto-Votaciones no hemos podido realizar la i
 
 ***
 
-### Descripción del sistema (1.500 palabras aproximadamente)
+### Descripción del sistema 
 El proyecto Decide-RioTinto-Cabina consiste en un sistema de votaciones electrónico. Este sistema nos facilita la recogida de información y la disponibilidad de realizar votaciones en cualquier dispositivo, ya sea accediendo desde un navegador web o desde la aplicación Decide Desktop en el escritorio. El sistema facilita dos tipos principales de votaciones:
 * Votación multirespuesta: Estas votaciones pueden contener entre una a varias preguntas en una misma instancia. Se pretende facilitar la recogida de información y su posterior procesado con este tipo de votaciones a la vez que se crean votaciones mas completas y dinámicas.
 * Votación Si/No: Votaciones de respuesta dual la cuál nos permite hacer preguntas mas concretas con una respuesta acotada.
@@ -54,7 +54,7 @@ se explicará el sistema desarrollado desde un punto de vista funcional y arquit
 ***
 
 
-### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+### Visión global del proceso de desarrollo 
 El proceso a seguir para el correcto desarrollo del proyecto se divide en diferentes aspectos que serán enunciados a continuación.
 * Reuniones: Las reuniones son un aspecto principal a la hora de realizar un proyecto el cuál requiere de la interacción de varios equipos y personas. Podemos distinguir entre reuniones formales e informales. Como reuniones formales entendemos aquellas previstas con antelación que tienen una fecha de inicio y una fecha de fin concertadas. Estas reuniones son principalmente realizadas para la puesta en común de diferentes puntos del proyecto, como se van ha realizar y el seguimiento de este. Estas reuniones se han llevado a cabo en dos partes. La primera es la reunión de los jefes de equipo y personas de interés para dicha reunión y la posterior comunicación con el resto del equipo por parte de dicho jefe de equipo. También se realizan internamente entre los equipos para el seguimiento, reparto de tarea y correcciones a realizar. El segundo tipo, las reuniones informales, son aquellas que pueden surgir en cualquier momento y son realizadas por diferentes medios de comunicación, principalmente utilizando la herramienta WhatsApp. Las reuniones formales hacen uso de Discord, así como alguna de las reuniones informales.
 * Issues: Las Issues son cualquier tarea, incremento o arreglo a implementar en el proyecto. Está issue es asignada a un miembro del equipo el cuál debe encargarse de realizarla. Una issue puede tener diferentes estados, entre los cuales encontramos los tres principales (TODO, In progress y Done). Para administrar el seguimiento de estas issues se ha utilizado la herramienta Zenhub, de la cuál disponen todos los miembros del equipo.
@@ -67,14 +67,22 @@ El proceso a seguir para el correcto desarrollo del proyecto se divide en difere
 
 ***
 
-### Entorno de desarrollo (800 palabras aproximadamente)
+### Entorno de desarrollo 
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
 
 ***
 
 ### Gestión de incidencias 
 
+## Gestión de incidencias
+
+En el siguiente enlace puede observar con detalle nuestro DashBoard de ZenHub con todas las incidencias del grupo:
+
+* https://github.com/EGC-RioTinto/decide#workspaces/egc-riotinto-5fe3b53cc011e80011f51d2c/board?repos=319744321
+
 Las incidencias internas se han tratado mediante reuniones con miembros de la pareja o del grupo en general en un canal privado de Discord hasta conseguir solucinarlas y finalmente poder tener funcionando la parte del código en cuestión. Así, cada vez que un desarrollador obtenía la solución a un problema, se probaba en local, luego se comunicaba que iba a ser _mergeada_ a la rama _develop_ y finalmente se creaba el _commit_ con la solución.
+
+![ImagenEjemploIssues](https://blog.zenhub.com/content/images/2020/09/twitter_automatedworkflows_workflow_v1-1.gif)
 
 * Ejemplo de solución la _issue_ "about": https://github.com/EGC-RioTinto/decide/issues/29
 
