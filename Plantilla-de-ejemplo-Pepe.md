@@ -39,7 +39,9 @@ La siguiente figura no es de nuestro proyecto pero nos permite visualizar de una
 ![ImagenDeEjemplo](https://user-images.githubusercontent.com/163561/45906786-497fc380-bdaa-11e8-956d-abcea2f10442.png)
 
 
-Para realizar todos los _commits_ se ha usado la plantilla que viene por defecto, en la cual simplemente mediante un comando por consola del tipo: **git commit -m "Funcion y breve descripción"** añadimos el contenido a la rama correspondiente y el _commit_ que lo especifica
+Para realizar todos los _commits_ se ha usado la plantilla que viene por defecto, en la cual simplemente mediante un comando por consola del tipo: **git commit -m "Funcion y breve descripción"** añadimos el contenido a la rama correspondiente y el _commit_ que lo especifica.
+
+* Ejemplo de _commit_ genérico: https://github.com/EGC-RioTinto-Cabina/decide-1/commit/dc4b8d6c9fa0bb8824b21cc03f2e2335ba219c7e
 
 
 
