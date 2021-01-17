@@ -74,7 +74,6 @@ debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las ve
 
 ### Gestión de incidencias 
 
-## Gestión de incidencias
 
 En el siguiente enlace puede observar con detalle nuestro DashBoard de ZenHub con todas las incidencias del grupo:
 
