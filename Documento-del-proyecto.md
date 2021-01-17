@@ -72,19 +72,56 @@ debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las ve
 
 ***
 
-### Gestión de incidencias (1.500 palabras aproximadamente)
-se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
+### Gestión de incidencias 
 
-La gestión de incidencias debería contener explícitamente dos apartados. Uno de cómo se han gestionado la incidencias internas y otro el cómo se han gestionado y se ofrece protocolo para gestionar las incidencias externas tanto las recibidas como las que se reporten a otros subsistemas. Las internas son aquellas incidencias relacionadas con el propio equipo, las externas son aquellas que se gestionan con el resto de equipos del proyecto.
+Las incidencias internas se han tratado mediante reuniones con miembros de la pareja o del grupo en general en un canal privado de Discord hasta conseguir solucinarlas y finalmente poder tener funcionando la parte del código en cuestión. Así, cada vez que un desarrollador obtenía la solución a un problema, se probaba en local, luego se comunicaba que iba a ser _mergeada_ a la rama _develop_ y finalmente se creaba el _commit_ con la solución.
 
-Cuando una incidencia esté relacionada con un _commit_, señalar el _commit_ dentro de la propia incidencia y viceversa. 
+* Ejemplo de solución la _issue_ "about": https://github.com/EGC-RioTinto/decide/issues/29
 
-Céntrese en los aspectos particulares de su proyecto en concreto:
-* Guía de cómo y cuándo crear incidencias: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías.
-* Plantilla(s) que ha usado para la gestión de incidencias
-* Elementos de las incidencias: prioridad, estado, tipo, roles
 
-En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla. 
+* Ejemplo de solución la _issue_ "URL Personalizable": https://github.com/EGC-RioTinto/decide/issues/5
+
+
+Así mismo cuando un miembro ha cambiado de _issue_ porque no era capaz de seguir con su desarrollo o porque dependía de código de compañeros de otros grupos que aún no estaba presente, se ha marcado como "Invalid" para dejar claro que no funciona dicha versión que no se va a seguir con su desarrollo por parte del miembro en cuestión.
+
+* Ejemplo de cambio de _issue_ a otra que se pueda hacer: https://github.com/EGC-RioTinto/decide/issues/24
+
+
+
+Por otro lado, a la hora de indicar los diferentes _Fixes_ de esas incidencias era mediante _commits_ cuyo mensaje indicase la solución aportada.
+
+* Ejemplo de _commit_ que arregla incidencia de que faltaba el css de la página: 
+
+https://github.com/EGC-RioTinto-Cabina/decide-1/commit/06a23d134ba9df5a4d3702b78689124c76026a9d
+
+* Arreglo de b-fom-radio: 
+
+https://github.com/EGC-RioTinto-Cabina/decide-1/commit/8046d0dbf695e98524de00abc3bde0dc5a0c4d3b
+
+
+Hemos hecho uso del sistema de etiquetado que nos ofrece ZenHub para marcar aquellar _issues_ que necesitan ser implementadas con "_Implementation_" y aquellas que no tienen aún su totalidad del funcionamiento o que no se comportan de manera esperada se marcan con "Bug".
+
+* Ejemplo de bug en el proyecto: https://github.com/EGC-RioTinto/decide/issues/26
+
+
+
+En cuanto al método de comunicación con otros grupos, hemos empleado Whatsapp para comunicar lo antes posible los problemas inoportunos surgidos.
+
+La siguiente figura no es de nuestro proyecto pero nos permite visualizar de una manera muy similar como quedaría nuestro DashBoard una vez que entran en juego todas las incidencias anteriormente mencionadas con un etiquetado con nombres muy parecidos y sugerentes y ocupando las mismas columnas:
+
+![ImagenDeEjemplo](https://user-images.githubusercontent.com/163561/45906786-497fc380-bdaa-11e8-956d-abcea2f10442.png)
+
+
+Para realizar todos los _commits_ se ha usado la plantilla que viene por defecto, en la cual simplemente mediante un comando por consola del tipo: **git commit -m "Funcion y breve descripción"** añadimos el contenido a la rama correspondiente y el _commit_ que lo especifica.
+
+* Ejemplo de _commit_ genérico: https://github.com/EGC-RioTinto-Cabina/decide-1/commit/dc4b8d6c9fa0bb8824b21cc03f2e2335ba219c7e
+
+
+
+
+
+
+
 
 ***
 
@@ -95,7 +132,7 @@ se explicarán los procesos, técnicas y herramientas para la gestión del códi
 
 ***
 
-### Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
+### Gestión de la construcción e integración continua 
 ![GitHub Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/GitHub_logo_2013.svg/150px-GitHub_logo_2013.svg.png)
 
 ## **GitHub como herramienta de control de versiones**
@@ -191,7 +228,7 @@ Actualmente disponemos de todo el software implementado en el proyecto actualiza
 
 ***
 
-### Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)
+### Gestión de liberaciones, despliegue y entregas 
 Se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
 * Proceso definido para las liberaciones con un apartado explícito de cómo ha elegido la licencia de software para su proyecto
 * Proceso definido para el despliegue
