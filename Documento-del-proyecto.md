@@ -187,6 +187,10 @@ _Probamos docker:_
 
 **docker run hello-world**
 
+Una vez comprobado que todo esta instalado nos dirigimos al directorio "/decide-1/docker" y hacemos un build desde el Dockerfile:
+**docker build -t decidee .**
+
+
 
 
 ### Ejercicio de propuesta de cambio
