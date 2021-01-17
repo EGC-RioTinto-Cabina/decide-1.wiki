@@ -180,7 +180,7 @@ Para realizar todos los _commits_ se ha usado la plantilla que viene por defecto
 
 ***
 
-### Gestión del código fuente (1.500 palabras aproximadamente)
+### Gestión del código fuente
 
 El principal foco de la gestión del código fuente es el respositorio central https://github.com/EGC-RioTinto/decide. En el se centrará todo el código realizado por los miembros de EGC-RioTinto, por lo que es la mayor fuente de conflictos. Para evitar estos conflictos cada grupo dispondrá de una rama en la cuál se subirá el desarrollo individual de los subequipos para su posterior merge a la rama principal. Esta rama principal debe estar lo más actualizada posible para que no se produzcan incongruencias imposibilitando el correcto desarrollo del proyecto.
 
