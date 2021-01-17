@@ -3,32 +3,32 @@
 
 Las incidencias internas se han tratado mediante reuniones con miembros de la pareja o del grupo en general en un canal privado de Discord hasta conseguir solucinarlas y finalmente poder tener funcionando la parte del código en cuestión. Así, cada vez que un desarrollador obtenía la solución a un problema, se probaba en local, luego se comunicaba que iba a ser _mergeada_ a la rama _develop_ y finalmente se creaba el _commit_ con la solución.
 
-Ejemplo de solución la _issue_ "about": https://github.com/EGC-RioTinto/decide/issues/29
+* Ejemplo de solución la _issue_ "about": https://github.com/EGC-RioTinto/decide/issues/29
 
 
-Ejemplo de solución la _issue_ "URL Personalizable": https://github.com/EGC-RioTinto/decide/issues/5
+* Ejemplo de solución la _issue_ "URL Personalizable": https://github.com/EGC-RioTinto/decide/issues/5
 
 
 Así mismo cuando un miembro ha cambiado de _issue_ porque no era capaz de seguir con su desarrollo o porque dependía de código de compañeros de otros grupos que aún no estaba presente, se ha marcado como "Invalid" para dejar claro que no funciona dicha versión que no se va a seguir con su desarrollo por parte del miembro en cuestión.
 
-Ejemplo de cambio de _issue_ a otra que se pueda hacer: https://github.com/EGC-RioTinto/decide/issues/24
+* Ejemplo de cambio de _issue_ a otra que se pueda hacer: https://github.com/EGC-RioTinto/decide/issues/24
 
 
 
 Por otro lado, a la hora de indicar los diferentes _Fixes_ de esas incidencias era mediante _commits_ cuyo mensaje indicase la solución aportada.
 
-Ejemplo de commit que arregla incidencia de que faltaba el css de la página: 
+* Ejemplo de commit que arregla incidencia de que faltaba el css de la página: 
 
 https://github.com/EGC-RioTinto-Cabina/decide-1/commit/06a23d134ba9df5a4d3702b78689124c76026a9d
 
-Arreglo de b-fom-radio: 
+* Arreglo de b-fom-radio: 
 
 https://github.com/EGC-RioTinto-Cabina/decide-1/commit/8046d0dbf695e98524de00abc3bde0dc5a0c4d3b
 
 
 Hemos hecho uso del sistema de etiquetado que nos ofrece ZenHub para marcar aquellar _issues_ que necesitan ser implementadas con "_Implementation_" y aquellas que no tienen aún su totalidad del funcionamiento o que no se comportan de manera esperada se marcan con "Bug".
 
-Ejemplo de bug en el proyecto: https://github.com/EGC-RioTinto/decide/issues/26
+* Ejemplo de bug en el proyecto: https://github.com/EGC-RioTinto/decide/issues/26
 
 
 
