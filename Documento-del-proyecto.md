@@ -141,51 +141,51 @@ _En primer lugar tenemos que instalar [Docker](https://docs.docker.com/engine/in
 _Para ello vamos a la terminal y desinstalamos cualquier versión antigua de Docker con el siguiente comando:_
 
 
-sudo apt-get remove docker docker-engine docker.io containerd runc
+**sudo apt-get remove docker docker-engine docker.io containerd runc**
 
 
 _Luego instalamos las dependencias que nos sugiere y finalmente el paquete con la llave de Docker:_
 
 
-sudo apt-get update
-sudo apt-get install \
-	apt-transport-https \
-	ca-certificates \
-	curl \
-	gnup-agent \
-	software-properties-common
+**sudo apt-get update**
+    **sudo apt-get install \**
+    **apt-transport-https \**
+    **ca-certificates \**
+    **curl \**
+    **gnup-agent \**
+    **software-properties-common**
 
 
-curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+**curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -**
  
  
  
 _Ahora actualizamos e instalamos Docker:_
 
 
-sudo apt-get update
+**sudo apt-get update**
 
-sudo apt-get install docker-ce docker-ce-cli containerd.io
+**sudo apt-get install docker-ce docker-ce-cli containerd.io**
 
  
 _Añadimos al grupo Docker nuestro usuario:_
 
 
-sudo usermod -aG docker $USER
+**sudo usermod -aG docker $USER**
 
 
 _Comprobamos si se ha instalado correctamente:_
 
-docker --version
+**docker --version**
  
 
 _Instalamos Docker compose:_
 
-sudo apt install docker-compose
+**sudo apt install docker-compose**
 
 _Probamos docker:_
 
-docker run hello-world
+**docker run hello-world**
 
 
 
