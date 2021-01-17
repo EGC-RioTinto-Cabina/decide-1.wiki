@@ -68,8 +68,32 @@ El proceso a seguir para el correcto desarrollo del proyecto se divide en difere
 ***
 
 ### Entorno de desarrollo 
-debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
+El equipo de desarrollo ha utilizado diferentes entornos de desarrollo. Estos entornos han sido elegidos individualmente ya sea por preferencias o facilidad de implementación con el proyecto. Se detallan a continuación:
+* Utilización de una maquina virtual en VirtualBox 6 con Ubuntu 20.04 LTS Server, utilizando Visual Studio Code para el desarrollo.
+* Instalación en el equipo de Ubuntu 20.04 LTS Desktop con Python 3.8.5  y Visual Studio Code.
+* Instalación de Ubuntu 20.04 LTS Desktop con Python 3.8.5 y Eclipse DE.
+* Instalación de Ubuntu 20.04 LTS Desktop con Python 3.8.5 y PyCharm EDU 2020.3.
+La instalación del proyecto requiere de ciertas dependencias para el correcto funcionamiento del mismo. Estas dependencias se instalan siguiendo la guía propuesta en la asignatura y son las siguientes:
+* Django 2.0
+* Pycryptoddome 3.6.6
+* Django REST Framework 3.7.7
+* Django Cors Headers 2.1.0
+* Requests 2.18.4
+* Django Filter 1.1.0
+* Pyscopg2 Binary en la versión 2.7.4
+* Django REST Swagger en la versión 2.2.0
+* Coverage en la versión 4.5.2
+* Django Nose 1.4.6
+* Jsonnet en la versión 0.12.1
+* Heroku
 
+La instalación de nuestro sistema puede ser totalmente personalizable como se puede ver en los distintos entornos de desarrollo descritos anteriormente. Todos siguen los siguientes pasos que vamos a mostrar a continuación:
+* Primero debemos de crear un entorno de desarrollo utilizando la consola y el comando python3 -m env nombreDelEntorno.
+* A continuación debemos de clonar el proyecto principal de nuestro repositorio intorduciendo git clone https://github.com/EGC-RioTinto-Cabina/decide-1
+* Una vez hecho esto pasaremos a activar el entorno con source/nombreDelEntorno/activate y accedemos al directorio decide dentro de este.
+* Pasaremos a instalar las dependencias utilizando el comando pip install wheel seguido de pip install -r requirements.txt.
+* Una vez instaladas nuestras dependencias debemos de acceder a nuestra base de datos con el comando sudo su - postgres.
+* Debemos de crear el usuario asignado a la base de datos, por lo que debemos introducir psql -c "create user decide with password 'decide'", y la base de datos con 'psql -c "create database decide owner decide"'.
 ***
 
 ### Gestión de incidencias 
