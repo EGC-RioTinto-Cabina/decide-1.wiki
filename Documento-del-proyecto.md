@@ -118,6 +118,7 @@ La instalación de nuestro sistema puede ser totalmente personalizable como se p
 * Necesitaremos un super usuario para acceder al sistema, por lo que para crearlo utilizaremos `./manage.py createsuperuser` y rellenaremos por consola todos los datos que se nos piden.
 * Para finalizar, solo nos queda la ejecución de nuestra aplicación. Esta se ejecuta con el comando `./manage.py runserver`, la cual podrá accederse desde http://localhost:8000
 
+Si queremos desarrollar el cliente de escritorio primero debemos de tener cualquier versión de PyCharm 2020.3. Una vez abierta debemos de dirigirnos al directorio de nuestro proyecto. Este se encuentra en decide/decide/booth/desktopClient. Al abrirlo nos pedirá instalar ciertas dependencias como pueden ser Django o Psyopg2. Aceptaremos la instalación de estas y podremos empezar a ejecutarlo.
 ***
 
 ### Gestión de incidencias 
