@@ -134,6 +134,60 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de las li
 * Proceso definido para las entregas
 * Política de nombrado e identificación de los entregables
 
+## Proceso definido para el despliegue en Docker:
+
+
+_En primer lugar tenemos que instalar [Docker](https://docs.docker.com/engine/install/ubuntu/), eligiendo la versión compatible con nuestro sistema, en nuestro caso, Ubuntu._
+_Para ello vamos a la terminal y desinstalamos cualquier versión antigua de Docker con el siguiente comando: _
+
+
+sudo apt-get remove docker docker-engine docker.io containerd runc
+
+
+Luego instalamos las dependencias que nos sugiere y finalmente el paquete con la llave de Docker:
+
+
+sudo apt-get update
+sudo apt-get install \
+	apt-transport-https \
+	ca-certificates \
+	curl \
+	gnup-agent \
+	software-properties-common
+
+
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+ 
+ 
+ 
+Ahora actualizamos e instalamos Docker:
+
+
+sudo apt-get update
+
+sudo apt-get install docker-ce docker-ce-cli containerd.io
+ 
+Añadimos al grupo Docker nuestro usuario:
+
+
+sudo usermod -aG docker $USER
+
+
+Comprobamos si se ha instalado correctamente:
+
+docker --version
+ 
+
+Instalamos Docker compose:
+
+sudo apt install docker-compose
+
+Probamos docker:
+
+docker run hello-world
+
+
+
 ### Ejercicio de propuesta de cambio
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
 
