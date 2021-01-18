@@ -387,6 +387,7 @@ _Documento del proyecto:_ **https://github.com/EGC-RioTinto-Cabina/decide-1/wiki
 
 
 En caso de enviar un fichero con la anterior información, este se llamará: **M3_Cabina_20_21.pdf**
+En la entrega deberá aparecer un video en formato "MP4" llamado: **Video_RioTinto_Cabina_M3.mp4**
 
 
 En cuando a los subapartados del documento del proyecto, todos se llaman igual que en el documento plantilla del proyecto y sus títulos están presentados con tamaños distintos de fuente (más grandes) para diferenciar bien la estructura del documento.
