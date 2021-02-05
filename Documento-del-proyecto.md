@@ -14,7 +14,7 @@ Elena y Laura: Lectura de json, parseo de fecha y hora de votaciones, implementa
 
 Miembro del equipo | Horas| Commits | LoC | Test | Issues | Nivel de Implicación | Incremento |
 -------------------|------|---------|-----|------|--------|----------------------|--------------
-Alférez Richarte, Álvaro Jesús| 50| 6 | 350 | 0 | 4 | Intermedio | Desarrollo del entorno de escritorio el cuál incluye log in, comprobaciones de acceso y la muestra de las preguntas
+Alférez Richarte, Álvaro Jesús| 50| 6 | 350 | 0 | 7 | Intermedio | Desarrollo del entorno de escritorio el cuál incluye log in, comprobaciones de acceso y la muestra de las preguntas
 Cáceres Romero, David |60 |16 |350 |6 |14  |  Asistencia | Implementados los HTML de las vistas de registro, welcome, Log-In, petición de censo para usuarios y cancelación de peticiones para administradores, además de la creación de los documentos CSS correspondientes a dichas vistas.
 España González, Elena |60 |11 |220 |5  |8  | Organización | Parseo de json de preguntas, implementación de votación de tipo si/no y multirespuestas en la página de cabina. Página de confirmación de la votación y planteada la traducción de la página.
 González Martín, Alejandro |60 |13 |280 |6 |14  | Asistencia | Implementados los HTML de las vistas de registro, welcome, Log-In, petición de censo para usuarios y cancelación de peticiones para administradores, además de la creación de los documentos CSS correspondientes a dichas vistas.
