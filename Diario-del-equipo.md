@@ -4,13 +4,13 @@
 * Asignatura: Evolución y gestión de la configuración
 * Milestone en el que se entrega la documentación: M3/M4
 
-## Miembros del grupo (en orden alfabético según apellido): 
-* [Alférez Richarte, Álvaro Jesús](https://github.com/alvalfric)
-* [Cáceres Romero, David](https://github.com/D-RHYM)
-* [España González, Elena](https://github.com/eleespana)
-* [González Martín, Alejandro](https://github.com/Alejandrogm1)
-* [Portillo Soler, Laura](https://github.com/lauporsol)
-* [Rojas Romero, José Joaquín](https://github.com/josrojrom1-20)
+## Miembros del grupo: 
+* Alférez Richarte, Álvaro Jesús
+* Cáceres Romero, David
+* España González, Elena
+* González Martín, Alejandro
+* Portillo Soler, Laura
+* Rojas Romero, José Joaquín
 
 # Resumen de total de reuniones empleadas en el equipo
 * Total de reuniones: 5
